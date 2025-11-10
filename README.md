@@ -1,0 +1,1 @@
+This Python script uses logistic regression to predict whether a user clicks on an online advertisement. It loads and cleans data, performs exploratory analysis with visualizations, scales features, splits data into training and testing sets, trains the model, and evaluates performance using accuracy, classification report, confusion matrix, and ROC curve.
